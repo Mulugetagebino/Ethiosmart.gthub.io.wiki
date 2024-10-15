@@ -1,4 +1,4 @@
-**# Our Service **
-* Mobile Mantainace
-* Computer Mantainace
+**# Our service**
+* Mobile Maintenace
+* Computer Maintenace
 * Data Recovery
